@@ -32,6 +32,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-timelines/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-timelines/releases/tag/v2.0.0)
 
 * Security: sanitise and escape the Timeline Link meta field on save and on output (previously saved with no sanitisation and echoed with no escaping).
